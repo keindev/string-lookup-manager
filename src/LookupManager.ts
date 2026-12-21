@@ -20,7 +20,7 @@ export class LookupManager<T> {
   add(value: string, position: number, info?: T): void {
     const newItem = new LookupItem<T>(value, position, info);
     let left = 0;
-    let middle = 0;
+    let middle: number;
     let right = this.#list.length - 1;
     let currentItem = this.#list[right];
 
