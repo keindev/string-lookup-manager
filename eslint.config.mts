@@ -1,8 +1,5 @@
 /// <reference types="node" />
 
-import js from '@eslint/js';
-import stylisticPlugin from '@stylistic/eslint-plugin';
-import vitestPlugin from '@vitest/eslint-plugin';
 import nodePlugin from 'eslint-plugin-n';
 import promisePlugin from 'eslint-plugin-promise';
 import { defineConfig } from 'eslint/config';
@@ -10,6 +7,10 @@ import globals from 'globals';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import tseslint from 'typescript-eslint';
+
+import js from '@eslint/js';
+import stylisticPlugin from '@stylistic/eslint-plugin';
+import vitestPlugin from '@vitest/eslint-plugin';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -196,7 +197,7 @@ export default defineConfig([
         },
       ],
       '@typescript-eslint/no-shadow': 'error',
-      '@typescript-eslint/no-unnecessary-type-arguments': 'warn',
+      '@typescript-eslint/no-unnecessary-type-arguments': 'off',
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_$' }],
       '@typescript-eslint/no-useless-constructor': 'error',
       '@typescript-eslint/prefer-for-of': 'warn',
