@@ -1,5 +1,8 @@
-import LookupItem from '../LookupItem.js';
+import { beforeEach, describe, expect, it } from 'vitest';
+
 import LookupManager from '../LookupManager.js';
+
+import type LookupItem from '../LookupItem.js';
 
 interface IExternalInfo {
   value: string;
